@@ -1,0 +1,13 @@
+pattern,algorithm,n=1000,n=5000,n=10000
+random,insertion,0.011509,0.320021,1.307879
+random,merge,0.000977,0.006165,0.013526
+random,timsort,0.000053,0.000383,0.000834
+sorted,insertion,0.000057,0.000320,0.000644
+sorted,merge,0.000693,0.003988,0.008703
+sorted,timsort,0.000003,0.000019,0.000033
+reversed,insertion,0.022374,0.629538,2.544968
+reversed,merge,0.000684,0.004040,0.008598
+reversed,timsort,0.000003,0.000019,0.000036
+nearly_sorted,insertion,0.002834,0.075262,0.306272
+nearly_sorted,merge,0.000894,0.005441,0.012072
+nearly_sorted,timsort,0.000032,0.000199,0.000452
